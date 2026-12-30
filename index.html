@@ -2,61 +2,58 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Technical Documentation</title>
+    <meta name="description" content="Technical reports by Bryan Ninamango on algorithms, mathematics and computer graphics.">
+    <meta name="color-scheme" content="light dark">
     <link rel="icon"
         href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="resources/css/style.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/legacy/web/pdf_viewer.css">
+    <link rel="stylesheet" href="resources/css/style.css">
 </head>
 
 <body>
-    <div class="main-container">
+    <aside class="sidebar">
+        <a class="brand" href="https://github.com/Bryannsss140101">
+            <img src="https://github.com/Bryannsss140101.png?size=80" alt="" width="36" height="36">
+            <span>
+                <strong>Bryannsss</strong>
+                <small>Technical Documentation</small>
+            </span>
+        </a>
+        <nav aria-label="Reports">
+            <ul id="report-list"></ul>
+        </nav>
+        <footer>© 2026 Bryan R. Ninamango Arroyo</footer>
+    </aside>
 
-        <aside class="sidebar">
-            <div class="brand">
-                <img src="https://github.com/Bryannsss140101.png" alt="Bryannsss" class="logo-img">
-                <div class="brand-text">
-                    <h1>Bryannsss</h1>
-                    <p>Technical Documentation</p>
-                </div>
+    <main>
+        <header>
+            <a class="back" href="#">← All reports</a>
+            <div class="info">
+                <h1 id="title"></h1>
+                <p id="description"></p>
             </div>
-
-            <nav class="nav-section">
-                <h3>Documents</h3>
-                <ul id="pdf-list" class="doc-list"></ul>
-            </nav>
-        </aside>
-
-        <main class="viewer-section">
-            <header class="viewer-header">
-                <div class="info-text">
-                    <h2 id="pdf-title">Select a Document</h2>
-                    <p id="pdf-description">Loading formatting...</p>
-                </div>
-                <div class="info-actions">
-                    <a id="open-btn" target="_blank" class="btn btn-secondary">Open Fullscreen</a>
-                    <a id="download-btn" download class="btn btn-primary">Download PDF</a>
-                </div>
-            </header>
-
-            <div class="iframe-wrapper">
-                <div class="iframe-container">
-                    <iframe id="pdf-frame"></iframe>
-                </div>
+            <div class="actions">
+                <a id="code" hidden>Code</a>
+                <a id="demo" hidden>Demo</a>
+                <a id="open" target="_blank" hidden>Open</a>
+                <a id="download" class="primary" download hidden>Download</a>
             </div>
+        </header>
+        <div class="reader">
+            <div id="pages" tabindex="0" aria-label="Report">
+                <div class="pdfViewer"></div>
+            </div>
+            <p id="status" role="status" hidden></p>
+        </div>
+    </main>
 
-            <footer class="footer">
-                <span>© 2026 Bryan R. Ninamango Arroyo. v1.0</span>
-            </footer>
-        </main>
-
-    </div>
-
-    <script src="resources/js/app.js"></script>
+    <script type="module" src="resources/js/app.js"></script>
 </body>
 
 </html>
