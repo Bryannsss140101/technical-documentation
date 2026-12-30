@@ -8,8 +8,8 @@ export const REPORTS = [
         title: "Digital Differential Analyzer",
         description: "Line rasterization with the DDA algorithm: theory, formulation and a Python implementation.",
         date: "June 2026",
-        code: "https://github.com/Bryannsss140101/algorithm-DDA",
-        demo: "https://algorithm-dda.onrender.com"
+        code: "https://github.com/Bryannsss140101/algorithm-dda",
+        demo: "https://bryannsss140101.github.io/algorithm-dda/"
     },
     {
         id: "tic-tac-toe",

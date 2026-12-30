@@ -17,7 +17,7 @@ The reports are in Spanish.
 
 | Report | Topic | Date | Project |
 | --- | --- | --- | --- |
-| [Digital Differential Analyzer](https://bryannsss140101.github.io/technical-documentation/#dda) | Line rasterization | June 2026 | [algorithm-DDA](https://github.com/Bryannsss140101/algorithm-DDA) |
+| [Digital Differential Analyzer](https://bryannsss140101.github.io/technical-documentation/#dda) | Line rasterization | June 2026 | [algorithm-dda](https://github.com/Bryannsss140101/algorithm-dda) |
 | [Tic Tac Toe](https://bryannsss140101.github.io/technical-documentation/#tic-tac-toe) | Minimax algorithm | January 2026 | [tic-tac-toe-minimax](https://github.com/Bryannsss140101/tic-tac-toe-minimax) |
 | [Area of a Circle](https://bryannsss140101.github.io/technical-documentation/#circle) | Integral calculus | January 2026 | |
 
