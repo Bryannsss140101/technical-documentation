@@ -5,10 +5,7 @@ Technical reports on algorithms, mathematics and computer graphics, written in L
 **[Read the reports](https://bryannsss140101.github.io/technical-documentation/)**
 
 <a href="https://bryannsss140101.github.io/technical-documentation/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="resources/img/page-dark.png">
-    <img src="resources/img/page-light.png" alt="The page showing the report on the Digital Differential Analyzer" width="720">
-  </picture>
+  <img src="resources/img/page.png" alt="The page showing the report on the Digital Differential Analyzer" width="720">
 </a>
 
 ## Reports

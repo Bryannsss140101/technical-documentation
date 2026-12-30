@@ -93,6 +93,14 @@ async function open(report) {
 // On a phone the list and the report are two screens; on a desktop, one.
 const phone = matchMedia("(max-width: 760px)");
 
+// Inside my portfolio, the links that leave the reports open in a new tab.
+if (self !== top) {
+    const home = $("home");
+    home.textContent = "Open in full ↗";
+    home.href = "./";
+    for (const a of [home, $("code"), $("demo")]) a.target = "_blank";
+}
+
 function route() {
     const report = REPORTS.find(r => `#${r.id}` === location.hash);
     document.body.classList.toggle("reading", Boolean(report));
